@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Runtime state & credentials (NEVER commit)
+state/
+profiles/
+.locks/
+live-runtime/
+*auth*.json
+vault.json
+*.pid
+*.log
+.stop-*
+.summon-*
+preview_cockpit.png
+preview_multi_accounts.png
